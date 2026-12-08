@@ -244,10 +244,9 @@ sections:
 
           - title: Reducing Post-Disaster Conflict Risk through Migrant Remittances
             authors:
-              - name: Elise Pizzi
               - name: Tianhui Wu
                 me: true
-                corresponding: true
+              - name: Elise Pizzi
               - name: Sara McLaughlin Mitchell
             abstract: >-
               How do migration and remittance patterns influence the relationship between
