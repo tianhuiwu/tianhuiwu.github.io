@@ -81,7 +81,6 @@ sections:
       - title: Peer-Reviewed Journal Articles
         papers:
           - title: "The Use of Visualization in Political Science: A Century of Growth and the Current State"
-            status: Forthcoming
             authors:
               - name: Frederick J. Boehmke
               - name: Thomas Dainty
@@ -92,8 +91,10 @@ sections:
                 me: true
                 corresponding: true
               - name: Weidong Zhang
+            year: 2026
             venue: "PS: Political Science & Politics"
             venue_url: https://www.cambridge.org/core/journals/ps-political-science-and-politics
+            pages: 1–11
             abstract: >-
               We provide an overview of visualization in political science. To trace how
               visualization practices have evolved, we sampled the first 25 articles from
@@ -108,12 +109,13 @@ sections:
               resulting dataset—comparing roughly 1,500 visualizations—allows us to assess
               both long-term changes and the current state of visualization in political
               science, and to compare usage patterns across journals and subfields.
-            links: []
-            # When the article is online, add for example:
-            # links:
-            #   - type: published
-            #     url: https://doi.org/10.1017/...
-            #     oa: gold
+            links:
+              - type: published
+                label: Published Version
+                url: https://doi.org/10.1017/S1049096526102686
+              - type: data
+                label: Dataverse
+                url: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/W3ZUKS
 
       - title: Chinese-Language Journal Articles
         papers:
